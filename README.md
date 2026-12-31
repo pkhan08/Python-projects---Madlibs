@@ -1,35 +1,50 @@
-# Beginner Projects
+# Beginner Python Projects
 
-## Python projects - Madlibs
- Mad Libs is a phrasal template word game which consists of one player prompting others for a list of words to substitute for blanks in a story before reading aloud.
+This repository is a collection of beginner-friendly Python projects for practising programming fundamentals such as input/output, variables, strings, conditionals, loops, functions, lists, randomness, and basic algorithms.
 
-## python projects - guess the number
-Computer has a secret number and i'ma guess that bish
+## Featured project: Python Mad Libs
 
-## get the computer to guess my number
-I give comp a range, it guesses, i respond with too high or too low and it slow narrows in on my number
+Mad Libs is a word-substitution game. The program asks the player for words (for example, an adjective, place, noun, or verb) without revealing the story first. It inserts the supplied words into a prepared template and prints a funny, unexpected story.
 
-## hangman
-import a massive word list and i've got to guess the right letters or ima get hanged rip :o also has a neat display so i know what's been guessed and what letters i have etc
+### What changed in the updated version
 
-## rock paper scissors
-better not lose but it's a basic sequence of conditional statements until someone wins
+- Added two different story templates that the player can choose from.
+- Added input validation so empty answers and invalid menu choices are handled.
+- Split the program into reusable functions for input, story creation, selection, and game flow.
+- Added a replay option so multiple stories can be played in one session.
+- Added a `main()` entry point so importing the file does not automatically start the game.
 
-## tic tac toe - we gonna play the computer
-Basic visual and gameplay against the computer
+### Why these features are useful
 
-## binary search
-compares a binary search runtime for 10000 calculations to a naive search of equivalent length
+| Feature | Why it is used |
+| --- | --- |
+| Functions | Keep the code organised and reusable. |
+| Dictionaries | Store each story's prompts and template together. |
+| Loops | Keep asking until valid input is received and allow replay. |
+| Input validation | Prevent blank answers and invalid menu selections. |
+| f-string / `str.format()` templates | Insert the player's words into the story. |
+| Main guard | Makes the file safe to import from another Python file. |
 
-## minesweeper
-dont get blown up my homie
+### Run Mad Libs
 
+Python 3.10 or newer is recommended.
 
-## sudoku solver
-we gone cheat the game my homie
+```bash
+python madlibs.py
+```
 
-## photo processing
-editting images in python (has small error in that I can't use my own images but i'll suss that out eventually)
+No third-party packages are required.
 
-## markov chain composer
-composed markov chains from word files to generate not so random text statements
+## Other projects in this repository
+
+- **Guess the Number:** practise random numbers, loops, and conditional comparisons.
+- **Hangman:** practise strings, sets, loops, and user input while guessing a hidden word.
+- **Rock Paper Scissors:** practise conditionals and random choices.
+- **Tic Tac Toe:** practise game logic and working with a board.
+- **Binary Search:** compare an efficient search algorithm with a linear search.
+- **Minesweeper:** practise grid-based logic and game state.
+- **Sudoku Solver:** explore backtracking and constraint checking.
+- **Photo Processing:** experiment with image transformations in Python.
+- **Markov Chain Composer:** explore text generation using word-transition probabilities.
+
+Each project is independent. Start with the relevant `.py` file and follow any project-specific instructions in its folder.
